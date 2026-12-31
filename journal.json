@@ -2,6 +2,43 @@
   "version": 1,
   "entries": [
     {
+      "slug": "me-rap",
+      "number": 3,
+      "date": "2026-12-30",
+      "status": "published",
+      "image": {
+        "src": "/asmara/cover.jpg",
+        "alt": {
+          "en": "KYOMI A-S-M-Ara official single cover",
+          "ja": "KYOMI「A-S-M-Ara」の公式シングルジャケット"
+        }
+      },
+      "en": {
+        "title": "Me? Rap?!",
+        "question": "You've surprised everyone with two rap singles, A-S-M-Ara and Big Talk, Small Walk. Where did that come from?",
+        "answer": [
+          "Someone challenged me to rap, and my first reaction was, “Me? RAP?!” (Laughs.) So I asked everyone on TikTok if they wanted to see whether a Japanese girl could rap. I thought it would be fun to surprise people with something completely unexpected.",
+          "A-S-M-Ara is probably the most ridiculous song I've made, and that's exactly why I love it. Who says you can't make a rap song about ASMR and squishies? Then I asked everyone to help me come up with a Tink Tink dance. I'm still waiting to see who has the best moves!",
+          "With Big Talk, Small Walk, I got to channel my inner Yin and have a little fun pretending to be a tough girl. I think Yang would have a hard time keeping a straight face.",
+          "Neither song was meant to be taken too seriously. I love making music that moves people emotionally, but sometimes I just want to make people laugh, dance, and forget about their troubles for a few minutes.",
+          "So, am I becoming a rapper? I wouldn't go that far. But you might want to be careful what you dare me to do next. (Laughs.)"
+        ]
+      },
+      "ja": {
+        "title": "私がラップ!?",
+        "question": "ラップのシングル「A-S-M-Ara」と「Big Talk, Small Walk」の2曲で、みんなを驚かせましたね。どうしてラップに挑戦したんですか？",
+        "answer": [
+          "ラップに挑戦してみてって言われて、最初は「えっ、私がラップ!?」って（笑）。それでTikTokで、日本人の女の子がラップできるか見てみたい？ってみんなに聞いたんです。誰も予想してなかったことをやって、びっくりさせたらおもしろいやろなって。",
+          "「A-S-M-Ara」は、今まで作った中でいちばんふざけた曲かもしれません。でも、そこが大好きなんです。ASMRとスクイーズをテーマにラップしたっていいやん？ それで、みんなにも「Tink Tinkダンス」を一緒に考えてってお願いしました。誰がいちばんいいダンスを見せてくれるか、まだ楽しみに待ってます！",
+          "「Big Talk, Small Walk」では、私の中のYinを思いっきり出して、強気な女の子になりきって、ちょっと遊んでみました。Yangやったら、たぶん笑いをこらえるのが大変やと思います。",
+          "どちらも、そんなに真面目に受け止めてほしくて作った曲じゃないんです。人の心を動かす音楽を作るのは大好き。でも、たまにはみんなに笑って、踊って、ほんの数分でも悩みごとを忘れてもらえたら、それだけでうれしいんです。",
+          "じゃあ、私、ラッパーになるの？ いやいや、そこまではね。でも、次に私に何を挑戦させるかは、ちょっと気をつけたほうがいいかも（笑）。"
+        ]
+      },
+      "track": "https://kyomikurose.com/asmara/",
+      "jaApproved": true
+    },
+    {
       "slug": "the-one-thing-i-left-off-my-list",
       "number": 2,
       "date": "2026-12-06",
