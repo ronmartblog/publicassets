@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "slug": "one-more-new-year",
+      "number": 5,
+      "date": "2027-01-01",
+      "status": "published",
+      "image": {
+        "src": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/b5/2d/9db52d59-651e-76fa-82c4-a1d629596689/artwork.jpg/1000x1000bb.jpg",
+        "alt": {
+          "en": "KYOMI One More official single cover",
+          "ja": "KYOMI「One More」の公式シングルジャケット"
+        }
+      },
+      "en": {
+        "title": "One More, Not One Day",
+        "question": "It's a new year, and One More has just arrived. Is this your song for everyone making a New Year's resolution?",
+        "answer": [
+          "Happy New Year! I wanted to make a song that could give you that little extra push when you're tempted to stop. Put it on at the gym, on a run, or when you're getting ready to face something you're nervous about. I hope you feel those drums and think, “Okay. One more.”",
+          "One more rep. One more risk. One more try. Maybe it's the last few seconds of your workout, or finding the courage to apply for something, speak up, or start again after being told no. They look like very different things, but to me they're all moments when we can choose not to give up on ourselves.",
+          "I'm not saying you have to be fearless or get everything right. Even Yin has a little voice in her head telling her she can't do something. Yang is the one who reminds her that it's okay to be scared. Both of them can take another step.",
+          "So if you have a New Year's resolution, don't worry about being perfect for the whole year. Just do the next thing you can, then see how far you've come. And if you need something to get you moving, I've made you a little soundtrack. (Laughs.)"
+        ]
+      },
+      "ja": {
+        "title": "いつかじゃなくて、もう一回",
+        "question": "新しい年が始まり、「One More」もリリースされましたね。新年の目標を立てたみんなに向けた曲なんですか？",
+        "answer": [
+          "あけましておめでとうございます！ もうやめようかな、って思ったときに、ほんの少し背中を押せる曲を作りたかったんです。ジムでも、ランニング中でも、ちょっと勇気がいることに向かう前でも。あの太鼓の音を感じて、「よし、もう一回」って思ってもらえたらうれしいな。",
+          "筋トレでもう一回。勇気を出してもう一つ挑戦。もう一度やってみる。トレーニングの最後の数秒かもしれないし、思い切って何かに応募したり、自分の意見を伝えたり、断られてもまた立ち上がったりすることかもしれません。全然違うことのようで、私にとってはどれも、自分を諦めないと決める瞬間なんです。",
+          "怖がらんと何でも完璧にやって、って言いたいんじゃないんです。Yinだって、心の中で「できっこない」って声が聞こえることがあります。Yangは、怖くてもええんやで、って思い出させてくれる。ふたりとも、もう一歩踏み出せるんです。",
+          "だから、新年の目標を立てたみんなも、一年中完璧でいようとせんでいいんです。今できる次の一歩を踏み出して、ふと振り返ったとき、どこまで来たか見てみてください。体を動かすきっかけが欲しくなったら、そのための小さなサウンドトラックも用意しましたよ（笑）。"
+        ]
+      },
+      "track": "https://open.spotify.com/track/1X9EbBSbrIeMVvJM0lnE46",
+      "jaApproved": true
+    },
+    {
       "slug": "me-rap",
       "number": 4,
       "date": "2026-12-30",
