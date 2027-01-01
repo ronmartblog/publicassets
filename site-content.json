@@ -1,0 +1,4357 @@
+{
+  "version": 1,
+  "updated": "2027-01-01",
+  "elements": {
+    "home.en.html1.head1.title1": {
+      "text": [
+        "KYOMI | Official Artist"
+      ]
+    },
+    "home.en.html1.head1.meta3": {
+      "attrs": {
+        "content": "Discover Kyomi Kurose, Japanese virtual recording artist. Listen to Christmas Looks Good on Me and Everything But Me."
+      }
+    },
+    "home.en.html1.head1.meta4": {
+      "attrs": {
+        "content": "https://kyomikurose.com/dual-persona-landscape.webp"
+      }
+    },
+    "home.en.html1.body1.header1.strong1.a1": {
+      "text": [
+        "KYOMI"
+      ],
+      "attrs": {
+        "href": "/en/"
+      }
+    },
+    "home.en.html1.body1.header1.nav1.a1": {
+      "text": [
+        "Music"
+      ],
+      "attrs": {
+        "href": "#releases"
+      }
+    },
+    "home.en.html1.body1.header1.nav1.a2": {
+      "text": [
+        "Videos"
+      ],
+      "attrs": {
+        "href": "#video"
+      }
+    },
+    "home.en.html1.body1.header1.nav1.a3": {
+      "text": [
+        "About"
+      ],
+      "attrs": {
+        "href": "#about"
+      }
+    },
+    "home.en.html1.body1.header1.nav1.a4": {
+      "text": [
+        "Gallery"
+      ],
+      "attrs": {
+        "href": "#gallery"
+      }
+    },
+    "home.en.html1.body1.header1.nav1.a5": {
+      "text": [
+        "In Her Own Words"
+      ],
+      "attrs": {
+        "href": "/in-her-own-words/"
+      }
+    },
+    "home.en.html1.body1.header1.nav1.a6": {
+      "text": [
+        "All links"
+      ],
+      "attrs": {
+        "href": "/links/"
+      }
+    },
+    "home.en.html1.body1.header1.div1": {
+      "text": [
+        " / "
+      ]
+    },
+    "home.en.html1.body1.header1.div1.a1": {
+      "text": [
+        "EN"
+      ],
+      "attrs": {
+        "href": "/en/"
+      }
+    },
+    "home.en.html1.body1.header1.div1.a2": {
+      "text": [
+        "日本語"
+      ],
+      "attrs": {
+        "href": "/ja/"
+      }
+    },
+    "home.en.html1.body1.header1.aside1.span1": {
+      "text": [
+        " Yang"
+      ]
+    },
+    "home.en.html1.body1.header1.aside1.span2": {
+      "text": [
+        " Yin"
+      ]
+    },
+    "home.en.html1.body1.header1.i1": {
+      "attrs": {
+        "aria-label": "Menu"
+      }
+    },
+    "home.en.html1.body1.main1.article1.h11": {
+      "text": [
+        "KYOMI"
+      ]
+    },
+    "home.en.html1.body1.main1.article1.em1": {
+      "text": [
+        "Music. Cinema. Imagination."
+      ]
+    },
+    "home.en.html1.body1.main1.article1.div2.a1": {
+      "text": [
+        " Explore the music"
+      ],
+      "attrs": {
+        "href": "#releases"
+      }
+    },
+    "home.en.html1.body1.main1.article1.div2.a2": {
+      "text": [
+        "Explore the videos"
+      ],
+      "attrs": {
+        "href": "#video"
+      }
+    },
+    "home.en.#music.h21": {
+      "text": [
+        "Everything But Me"
+      ]
+    },
+    "home.en.#music.em1": {
+      "text": [
+        "One artist. Two sides."
+      ]
+    },
+    "home.en.#video.h21": {
+      "text": [
+        "Official music videos"
+      ]
+    },
+    "home.en.#about.div1.h21": {
+      "text": [
+        "Meet Kyomi"
+      ]
+    },
+    "home.en.#about.div1.p1": {
+      "text": [
+        "Kyomi Kurose is a Japanese virtual recording artist. Her electronic pop moves between the quiet of a Kyoto morning and the rush of a festival stage."
+      ]
+    },
+    "home.en.#about.img1": {
+      "attrs": {
+        "alt": "Kyomi under cherry blossoms",
+        "src": "/reference-yang-white-lace-frame.webp"
+      }
+    },
+    "home.en.#gallery.h21": {
+      "text": [
+        "Kyomi’s world"
+      ]
+    },
+    "home.en.#gallery.div1.img1": {
+      "attrs": {
+        "alt": "Autumn kimono",
+        "src": "/reference-kyoto-kimono.webp"
+      }
+    },
+    "home.en.#gallery.div1.img2": {
+      "attrs": {
+        "alt": "Tokyo at night",
+        "src": "/reference-yin-black-lace.webp"
+      }
+    },
+    "home.en.#gallery.div1.img3": {
+      "attrs": {
+        "alt": "On stage",
+        "src": "/reference-concert-black.webp"
+      }
+    },
+    "home.en.html1.body1.footer1.strong1": {
+      "text": [
+        "KYOMI"
+      ]
+    },
+    "home.en.html1.body1.footer1.div1.a1": {
+      "attrs": {
+        "aria-label": "YouTube",
+        "href": "/youtube"
+      }
+    },
+    "home.en.html1.body1.footer1.div1.a2": {
+      "attrs": {
+        "aria-label": "TikTok",
+        "href": "/tiktok"
+      }
+    },
+    "home.en.html1.body1.footer1.div1.a3": {
+      "attrs": {
+        "aria-label": "Instagram",
+        "href": "/instagram"
+      }
+    },
+    "home.en.html1.body1.footer1.div1.a4": {
+      "attrs": {
+        "aria-label": "Facebook",
+        "href": "/facebook"
+      }
+    },
+    "home.en.html1.body1.footer1.div1.a5": {
+      "attrs": {
+        "aria-label": "X",
+        "href": "/x"
+      }
+    },
+    "home.en.html1.body1.footer1.a1": {
+      "attrs": {
+        "href": "/links"
+      }
+    },
+    "home.en.html1.body1.footer1.a1.b1": {
+      "text": [
+        "All links"
+      ]
+    },
+    "home.en.html1.body1.footer1.small1": {
+      "text": [
+        "© 2026 "
+      ]
+    },
+    "home.en.html1.body1.footer1.small1.a1": {
+      "text": [
+        "Kyomi Studios"
+      ],
+      "attrs": {
+        "href": "/studio"
+      }
+    },
+    "home.ja.html1.head1.title1": {
+      "text": [
+        "KYOMI | 公式サイト"
+      ]
+    },
+    "home.ja.html1.head1.meta3": {
+      "attrs": {
+        "content": "Discover Kyomi Kurose, Japanese virtual recording artist. Listen to Christmas Looks Good on Me and Everything But Me."
+      }
+    },
+    "home.ja.html1.head1.meta4": {
+      "attrs": {
+        "content": "https://kyomikurose.com/dual-persona-landscape.webp"
+      }
+    },
+    "home.ja.html1.body1.header1.strong1.a1": {
+      "text": [
+        "KYOMI"
+      ],
+      "attrs": {
+        "href": "/ja/"
+      }
+    },
+    "home.ja.html1.body1.header1.nav1.a1": {
+      "text": [
+        "音楽"
+      ],
+      "attrs": {
+        "href": "#releases"
+      }
+    },
+    "home.ja.html1.body1.header1.nav1.a2": {
+      "text": [
+        "映像"
+      ],
+      "attrs": {
+        "href": "#video"
+      }
+    },
+    "home.ja.html1.body1.header1.nav1.a3": {
+      "text": [
+        "プロフィール"
+      ],
+      "attrs": {
+        "href": "#about"
+      }
+    },
+    "home.ja.html1.body1.header1.nav1.a4": {
+      "text": [
+        "ギャラリー"
+      ],
+      "attrs": {
+        "href": "#gallery"
+      }
+    },
+    "home.ja.html1.body1.header1.nav1.a5": {
+      "text": [
+        "キョウミのことば"
+      ],
+      "attrs": {
+        "href": "/ja/in-her-own-words/"
+      }
+    },
+    "home.ja.html1.body1.header1.nav1.a6": {
+      "text": [
+        "すべてのリンク"
+      ],
+      "attrs": {
+        "href": "/ja/links/"
+      }
+    },
+    "home.ja.html1.body1.header1.div1": {
+      "text": [
+        " / "
+      ]
+    },
+    "home.ja.html1.body1.header1.div1.a1": {
+      "text": [
+        "EN"
+      ],
+      "attrs": {
+        "href": "/en/"
+      }
+    },
+    "home.ja.html1.body1.header1.div1.a2": {
+      "text": [
+        "日本語"
+      ],
+      "attrs": {
+        "href": "/ja/"
+      }
+    },
+    "home.ja.html1.body1.header1.aside1.span1": {
+      "text": [
+        " Yang"
+      ]
+    },
+    "home.ja.html1.body1.header1.aside1.span2": {
+      "text": [
+        " Yin"
+      ]
+    },
+    "home.ja.html1.body1.header1.i1": {
+      "attrs": {
+        "aria-label": "メニュー"
+      }
+    },
+    "home.ja.html1.body1.main1.article1.h11": {
+      "text": [
+        "KYOMI"
+      ]
+    },
+    "home.ja.html1.body1.main1.article1.em1": {
+      "text": [
+        "音楽、映像、そして想像力。"
+      ]
+    },
+    "home.ja.html1.body1.main1.article1.div2.a1": {
+      "text": [
+        " 楽曲を探す"
+      ],
+      "attrs": {
+        "href": "#releases"
+      }
+    },
+    "home.ja.html1.body1.main1.article1.div2.a2": {
+      "text": [
+        "ミュージックビデオを探す"
+      ],
+      "attrs": {
+        "href": "#video"
+      }
+    },
+    "home.ja.#music.h21": {
+      "text": [
+        "Everything But Me"
+      ]
+    },
+    "home.ja.#music.em1": {
+      "text": [
+        "ひとりのアーティスト、ふたつの顔。"
+      ]
+    },
+    "home.ja.#video.h21": {
+      "text": [
+        "公式ミュージックビデオ"
+      ]
+    },
+    "home.ja.#about.div1.h21": {
+      "text": [
+        "KYOMIについて"
+      ]
+    },
+    "home.ja.#about.div1.p1": {
+      "text": [
+        "黒瀬キョウミは、日本のバーチャルアーティスト。京都の朝の静けさから、フェスのステージの高揚感まで。その音楽は、対照的なふたつの世界を行き来するエレクトロポップです。"
+      ]
+    },
+    "home.ja.#about.img1": {
+      "attrs": {
+        "alt": "桜の下のKYOMI",
+        "src": "/reference-yang-white-lace-frame.webp"
+      }
+    },
+    "home.ja.#gallery.h21": {
+      "text": [
+        "KYOMIの世界"
+      ]
+    },
+    "home.ja.#gallery.div1.img1": {
+      "attrs": {
+        "alt": "秋の着物姿",
+        "src": "/reference-kyoto-kimono.webp"
+      }
+    },
+    "home.ja.#gallery.div1.img2": {
+      "attrs": {
+        "alt": "東京の夜",
+        "src": "/reference-yin-black-lace.webp"
+      }
+    },
+    "home.ja.#gallery.div1.img3": {
+      "attrs": {
+        "alt": "ステージ上のKYOMI",
+        "src": "/reference-concert-black.webp"
+      }
+    },
+    "home.ja.html1.body1.footer1.strong1": {
+      "text": [
+        "KYOMI"
+      ]
+    },
+    "home.ja.html1.body1.footer1.div1.a1": {
+      "attrs": {
+        "aria-label": "YouTube",
+        "href": "/youtube"
+      }
+    },
+    "home.ja.html1.body1.footer1.div1.a2": {
+      "attrs": {
+        "aria-label": "TikTok",
+        "href": "/tiktok"
+      }
+    },
+    "home.ja.html1.body1.footer1.div1.a3": {
+      "attrs": {
+        "aria-label": "Instagram",
+        "href": "/instagram"
+      }
+    },
+    "home.ja.html1.body1.footer1.div1.a4": {
+      "attrs": {
+        "aria-label": "Facebook",
+        "href": "/facebook"
+      }
+    },
+    "home.ja.html1.body1.footer1.div1.a5": {
+      "attrs": {
+        "aria-label": "X",
+        "href": "/x"
+      }
+    },
+    "home.ja.html1.body1.footer1.a1": {
+      "attrs": {
+        "href": "/ja/links/"
+      }
+    },
+    "home.ja.html1.body1.footer1.a1.b1": {
+      "text": [
+        "すべてのリンク"
+      ]
+    },
+    "home.ja.html1.body1.footer1.small1": {
+      "text": [
+        "© 2026 "
+      ]
+    },
+    "home.ja.html1.body1.footer1.small1.a1": {
+      "text": [
+        "Kyomi Studios"
+      ],
+      "attrs": {
+        "href": "/studio"
+      }
+    },
+    "links.en.html1.head1.title1": {
+      "text": [
+        "KYOMI | Find Kyomi"
+      ]
+    },
+    "links.en.html1.head1.meta3": {
+      "attrs": {
+        "content": "Discover Kyomi Kurose, Japanese virtual recording artist. Choose a music service, find individual releases and create with KYOMI."
+      }
+    },
+    "links.en.html1.head1.meta4": {
+      "attrs": {
+        "content": "https://kyomikurose.com/dual-persona-landscape.webp"
+      }
+    },
+    "links.en.html1.body1.header1.a1": {
+      "text": [
+        "KYOMI"
+      ],
+      "attrs": {
+        "href": "/en/"
+      }
+    },
+    "links.en.html1.body1.header1.a2": {
+      "text": [
+        "Back home"
+      ],
+      "attrs": {
+        "href": "/en/"
+      }
+    },
+    "links.en.html1.body1.header1.div1": {
+      "text": [
+        " / "
+      ]
+    },
+    "links.en.html1.body1.header1.div1.a1": {
+      "text": [
+        "EN"
+      ],
+      "attrs": {
+        "href": "/en/"
+      }
+    },
+    "links.en.html1.body1.header1.div1.a2": {
+      "text": [
+        "日本語"
+      ],
+      "attrs": {
+        "href": "/ja/"
+      }
+    },
+    "links.en.html1.body1.header1.div2": {
+      "attrs": {
+        "aria-label": "Appearance"
+      }
+    },
+    "links.en.#light": {
+      "text": [
+        "Yang"
+      ]
+    },
+    "links.en.#dark": {
+      "text": [
+        "Yin"
+      ]
+    },
+    "links.en.html1.body1.main1.div1.div1.h11": {
+      "text": [
+        "Music without"
+      ]
+    },
+    "links.en.html1.body1.main1.div1.div1.h11.em1": {
+      "text": [
+        "borders."
+      ]
+    },
+    "links.en.html1.body1.main1.div1.div1.p1": {
+      "text": [
+        "Find KYOMI on your favorite music service."
+      ]
+    },
+    "links.en.#listen.div1.h21": {
+      "text": [
+        "Listen now"
+      ]
+    },
+    "links.en.#listen.div1.a1": {
+      "text": [
+        "Choose a song ↓"
+      ],
+      "attrs": {
+        "href": "#singles"
+      }
+    },
+    "links.en.#listen.div2.a1": {
+      "text": [
+        "Spotify"
+      ],
+      "attrs": {
+        "href": "/spotify"
+      }
+    },
+    "links.en.#listen.div2.a1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/spotify.svg"
+      }
+    },
+    "links.en.#listen.div2.a1.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.en.#listen.div2.a2": {
+      "text": [
+        "Apple Music"
+      ],
+      "attrs": {
+        "href": "/applemusic"
+      }
+    },
+    "links.en.#listen.div2.a2.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/applemusic.svg"
+      }
+    },
+    "links.en.#listen.div2.a2.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.en.#listen.div2.a3": {
+      "text": [
+        "Amazon Music"
+      ],
+      "attrs": {
+        "href": "/amazonmusic"
+      }
+    },
+    "links.en.#listen.div2.a3.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/amazon.svg"
+      }
+    },
+    "links.en.#listen.div2.a3.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.en.#listen.div2.a4": {
+      "text": [
+        "YouTube Music"
+      ],
+      "attrs": {
+        "href": "/youtubemusic"
+      }
+    },
+    "links.en.#listen.div2.a4.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/youtubemusic.svg"
+      }
+    },
+    "links.en.#listen.div2.a4.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.en.#listen.div2.a5": {
+      "text": [
+        "SoundCloud"
+      ],
+      "attrs": {
+        "href": "/soundcloud"
+      }
+    },
+    "links.en.#listen.div2.a5.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/soundcloud.svg"
+      }
+    },
+    "links.en.#listen.div2.a5.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.en.#listen.div2.a6": {
+      "text": [
+        "Shazam"
+      ],
+      "attrs": {
+        "href": "/shazam"
+      }
+    },
+    "links.en.#listen.div2.a6.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/shazam.svg"
+      }
+    },
+    "links.en.#listen.div2.a6.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.en.#singles.h21": {
+      "text": [
+        "Individual releases"
+      ]
+    },
+    "links.en.#singles.p1": {
+      "text": [
+        "Choose a song for direct links, including Deezer, Qobuz and iHeartRadio."
+      ]
+    },
+    "links.en.#singles.button1": {
+      "text": [
+        "Report a missing or incorrect link"
+      ]
+    },
+    "links.en.#create.div1.h21": {
+      "text": [
+        "Create with Kyomi"
+      ]
+    },
+    "links.en.#create.div1.p1": {
+      "text": [
+        "Make a video with KYOMI’s music. On TikTok, explore her profile and choose a song’s sound from an eligible post."
+      ]
+    },
+    "links.en.#create.div1.a1": {
+      "text": [
+        " Explore KYOMI on TikTok ↗"
+      ],
+      "attrs": {
+        "href": "/tiktok"
+      }
+    },
+    "links.en.#create.div1.a1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/tiktok.svg"
+      }
+    },
+    "links.en.#create.div2.a1": {
+      "text": [
+        " Explore Kyomi’s Shorts "
+      ],
+      "attrs": {
+        "href": "/youtube/shorts"
+      }
+    },
+    "links.en.#create.div2.a1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/youtube.svg"
+      }
+    },
+    "links.en.#create.div2.a1.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.en.#create.div2.p1": {
+      "text": [
+        "On YouTube, tap the sound on an eligible Short to see more videos. Choose “Use this sound” if available."
+      ]
+    },
+    "links.en.#create.div2.p2": {
+      "text": [
+        "For Reels, search the music library by song title and KYOMI. Audio options vary by region and account."
+      ]
+    },
+    "links.en.#follow.h21": {
+      "text": [
+        "Follow Kyomi"
+      ]
+    },
+    "links.en.#follow.div1.a1": {
+      "text": [
+        "YouTube"
+      ],
+      "attrs": {
+        "href": "/youtube"
+      }
+    },
+    "links.en.#follow.div1.a1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/youtube.svg"
+      }
+    },
+    "links.en.#follow.div1.a1.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.en.#follow.div1.a2": {
+      "text": [
+        "Vevo"
+      ],
+      "attrs": {
+        "href": "/vevo"
+      }
+    },
+    "links.en.#follow.div1.a2.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/vevo.png"
+      }
+    },
+    "links.en.#follow.div1.a2.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.en.#follow.div1.a3": {
+      "text": [
+        "TikTok"
+      ],
+      "attrs": {
+        "href": "/tiktok"
+      }
+    },
+    "links.en.#follow.div1.a3.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/tiktok.svg"
+      }
+    },
+    "links.en.#follow.div1.a3.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.en.#follow.div1.a4": {
+      "text": [
+        "Instagram"
+      ],
+      "attrs": {
+        "href": "/instagram"
+      }
+    },
+    "links.en.#follow.div1.a4.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/instagram.svg"
+      }
+    },
+    "links.en.#follow.div1.a4.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.en.#follow.div1.a5": {
+      "text": [
+        "Facebook"
+      ],
+      "attrs": {
+        "href": "/facebook"
+      }
+    },
+    "links.en.#follow.div1.a5.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/facebook.svg"
+      }
+    },
+    "links.en.#follow.div1.a5.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.en.#follow.div1.a6": {
+      "attrs": {
+        "aria-label": "X",
+        "href": "/x"
+      }
+    },
+    "links.en.#follow.div1.a6.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/x.svg"
+      }
+    },
+    "links.en.#follow.div1.a6.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.en.#discover.details1.summary1": {
+      "text": [
+        "More ways to discover KYOMI"
+      ]
+    },
+    "links.en.#discover.details1.p1": {
+      "text": [
+        "Pending verification. Availability varies by country and service. Search for the selected song and check the artist before sharing a result."
+      ]
+    },
+    "links.en.#discover.details1.label1": {
+      "text": [
+        "Search terms"
+      ]
+    },
+    "links.en.#copy": {
+      "text": [
+        "Copy"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li1.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/pandora.svg"
+      }
+    },
+    "links.en.#discover.details1.ul1.li1.div1.strong1": {
+      "text": [
+        "Pandora"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li1.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li1.div2.a1": {
+      "text": [
+        "Search ↗"
+      ],
+      "attrs": {
+        "href": "/pandora"
+      }
+    },
+    "links.en.#discover.details1.ul1.li1.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li1.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li2.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/boomplay.ico"
+      }
+    },
+    "links.en.#discover.details1.ul1.li2.div1.strong1": {
+      "text": [
+        "Boomplay"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li2.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li2.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/boomplay"
+      }
+    },
+    "links.en.#discover.details1.ul1.li2.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li2.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li3.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/audiomack.svg"
+      }
+    },
+    "links.en.#discover.details1.ul1.li3.div1.strong1": {
+      "text": [
+        "Audiomack"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li3.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li3.div2.a1": {
+      "text": [
+        "Search ↗"
+      ],
+      "attrs": {
+        "href": "/audiomack"
+      }
+    },
+    "links.en.#discover.details1.ul1.li3.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li3.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li4.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/joox.ico"
+      }
+    },
+    "links.en.#discover.details1.ul1.li4.div1.strong1": {
+      "text": [
+        "JOOX"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li4.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li4.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/joox"
+      }
+    },
+    "links.en.#discover.details1.ul1.li4.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li4.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li5.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/kkbox.ico"
+      }
+    },
+    "links.en.#discover.details1.ul1.li5.div1.strong1": {
+      "text": [
+        "KKBOX"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li5.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li5.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/kkbox"
+      }
+    },
+    "links.en.#discover.details1.ul1.li5.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li5.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li6.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/jiosaavn.ico"
+      }
+    },
+    "links.en.#discover.details1.ul1.li6.div1.strong1": {
+      "text": [
+        "JioSaavn"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li6.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li6.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/jiosaavn"
+      }
+    },
+    "links.en.#discover.details1.ul1.li6.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li6.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li7.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/anghami.jpeg"
+      }
+    },
+    "links.en.#discover.details1.ul1.li7.div1.strong1": {
+      "text": [
+        "Anghami"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li7.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li7.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/anghami"
+      }
+    },
+    "links.en.#discover.details1.ul1.li7.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li7.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li8.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/claro.png"
+      }
+    },
+    "links.en.#discover.details1.ul1.li8.div1.strong1": {
+      "text": [
+        "Claro música"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li8.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li8.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/claro"
+      }
+    },
+    "links.en.#discover.details1.ul1.li8.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li8.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li9.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/neteasecloudmusic.svg"
+      }
+    },
+    "links.en.#discover.details1.ul1.li9.div1.strong1": {
+      "text": [
+        "NetEase Cloud Music"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li9.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li9.div2.a1": {
+      "text": [
+        "Search ↗"
+      ],
+      "attrs": {
+        "href": "/netease"
+      }
+    },
+    "links.en.#discover.details1.ul1.li9.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li9.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li10.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/qq.ico"
+      }
+    },
+    "links.en.#discover.details1.ul1.li10.div1.strong1": {
+      "text": [
+        "QQ Music"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li10.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li10.div2.a1": {
+      "text": [
+        "Search ↗"
+      ],
+      "attrs": {
+        "href": "/qq"
+      }
+    },
+    "links.en.#discover.details1.ul1.li10.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li10.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li11.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/kugou.jpeg"
+      }
+    },
+    "links.en.#discover.details1.ul1.li11.div1.strong1": {
+      "text": [
+        "Kugou Music"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li11.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li11.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/kugou"
+      }
+    },
+    "links.en.#discover.details1.ul1.li11.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li11.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li12.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/kuwo.png"
+      }
+    },
+    "links.en.#discover.details1.ul1.li12.div1.strong1": {
+      "text": [
+        "Kuwo Music"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li12.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li12.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/kuwo"
+      }
+    },
+    "links.en.#discover.details1.ul1.li12.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li12.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li13.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/wesing.png"
+      }
+    },
+    "links.en.#discover.details1.ul1.li13.div1.strong1": {
+      "text": [
+        "WeSing"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li13.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li13.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/wesing"
+      }
+    },
+    "links.en.#discover.details1.ul1.li13.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li13.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li14.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/pretzel.ico"
+      }
+    },
+    "links.en.#discover.details1.ul1.li14.div1.strong1": {
+      "text": [
+        "Pretzel"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li14.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li14.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/pretzel"
+      }
+    },
+    "links.en.#discover.details1.ul1.li14.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li14.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li15.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/touchtunes.png"
+      }
+    },
+    "links.en.#discover.details1.ul1.li15.div1.strong1": {
+      "text": [
+        "TouchTunes"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li15.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li15.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/touchtunes"
+      }
+    },
+    "links.en.#discover.details1.ul1.li15.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li15.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li16.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/snapchat.svg"
+      }
+    },
+    "links.en.#discover.details1.ul1.li16.div1.strong1": {
+      "text": [
+        "Snapchat"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li16.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li16.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/snapchat"
+      }
+    },
+    "links.en.#discover.details1.ul1.li16.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li16.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li17.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/capcut.ico"
+      }
+    },
+    "links.en.#discover.details1.ul1.li17.div1.strong1": {
+      "text": [
+        "CapCut"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li17.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li17.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/capcut"
+      }
+    },
+    "links.en.#discover.details1.ul1.li17.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li17.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li18.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/luna.png"
+      }
+    },
+    "links.en.#discover.details1.ul1.li18.div1.strong1": {
+      "text": [
+        "Luna · 汽水音乐"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li18.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li18.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/luna"
+      }
+    },
+    "links.en.#discover.details1.ul1.li18.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li18.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li19.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/instagram.svg"
+      }
+    },
+    "links.en.#discover.details1.ul1.li19.div1.strong1": {
+      "text": [
+        "Instagram Reels"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li19.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li19.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/reels"
+      }
+    },
+    "links.en.#discover.details1.ul1.li19.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li19.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li20.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/hyperfollow.ico"
+      }
+    },
+    "links.en.#discover.details1.ul1.li20.div1.strong1": {
+      "text": [
+        "DistroVid Gallery"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li20.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li20.div2.a1": {
+      "text": [
+        "About DistroVid ↗"
+      ],
+      "attrs": {
+        "href": "/distrovid"
+      }
+    },
+    "links.en.#discover.details1.ul1.li20.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li20.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li21.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/movistar.jpeg"
+      }
+    },
+    "links.en.#discover.details1.ul1.li21.div1.strong1": {
+      "text": [
+        "Movistar Música"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li21.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li21.div2.a1": {
+      "text": [
+        "App Store · CO ↗"
+      ],
+      "attrs": {
+        "href": "/movistar"
+      }
+    },
+    "links.en.#discover.details1.ul1.li21.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li21.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li22.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/lola.jpeg"
+      }
+    },
+    "links.en.#discover.details1.ul1.li22.div1.strong1": {
+      "text": [
+        "Lola Music"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li22.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li22.div2.a1": {
+      "text": [
+        "App Store · CO ↗"
+      ],
+      "attrs": {
+        "href": "/lola"
+      }
+    },
+    "links.en.#discover.details1.ul1.li22.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li22.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li23.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/beatport.svg"
+      }
+    },
+    "links.en.#discover.details1.ul1.li23.div1.strong1": {
+      "text": [
+        "Beatport"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li23.div1.small1": {
+      "text": [
+        "Pending verification"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li23.div2.a1": {
+      "text": [
+        "Open service ↗"
+      ],
+      "attrs": {
+        "href": "/beatport"
+      }
+    },
+    "links.en.#discover.details1.ul1.li23.div2.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#discover.details1.ul1.li23.div2.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.#help.h21": {
+      "text": [
+        "Help fans find the music"
+      ]
+    },
+    "links.en.#help.p1": {
+      "text": [
+        "Found another release or spotted a problem? Send the details to the team for review."
+      ]
+    },
+    "links.en.#help.button1": {
+      "text": [
+        "Found KYOMI?"
+      ]
+    },
+    "links.en.#help.button2": {
+      "text": [
+        "Report a problem"
+      ]
+    },
+    "links.en.html1.body1.footer1.small1": {
+      "text": [
+        "The studio behind the artist"
+      ]
+    },
+    "links.en.html1.body1.footer1.h21": {
+      "text": [
+        "KYOMI STUDIOS"
+      ]
+    },
+    "links.en.html1.body1.footer1.p1": {
+      "text": [
+        "Where music, imagination and technology meet."
+      ]
+    },
+    "links.en.html1.body1.footer1.p2": {
+      "text": [
+        "Independent record label & creative studio"
+      ]
+    },
+    "links.en.html1.body1.footer1.a1": {
+      "text": [
+        " Connect with Kyomi Studios ↗"
+      ],
+      "attrs": {
+        "href": "https://www.linkedin.com/company/kyomistudios/"
+      }
+    },
+    "links.en.html1.body1.footer1.a1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/linkedin.svg"
+      }
+    },
+    "links.en.html1.body1.footer1.p3.a1": {
+      "text": [
+        "Messenger"
+      ],
+      "attrs": {
+        "href": "https://m.me/kyomikurose"
+      }
+    },
+    "links.en.html1.body1.footer1.p3.a2": {
+      "text": [
+        "Email"
+      ],
+      "attrs": {
+        "href": "mailto:kyomikurose@gmail.com"
+      }
+    },
+    "links.en.html1.body1.footer1.p4": {
+      "text": [
+        "Kyomi Kurose is a Japanese virtual recording artist."
+      ]
+    },
+    "links.en.html1.body1.footer1.a2": {
+      "text": [
+        "Return home"
+      ],
+      "attrs": {
+        "href": "/en/"
+      }
+    },
+    "links.en.#close": {
+      "text": [
+        "×"
+      ],
+      "attrs": {
+        "aria-label": "Close report"
+      }
+    },
+    "links.en.#title": {
+      "text": [
+        "Send a tip"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.p1": {
+      "text": [
+        "Prepare a private message for Kyomi Studios. Nothing is sent until you paste and send it in Messenger."
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1": {
+      "text": [
+        "Platform"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option1": {
+      "text": [
+        "Select a platform"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option2": {
+      "text": [
+        "Spotify"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option3": {
+      "text": [
+        "Apple Music"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option4": {
+      "text": [
+        "Amazon Music"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option5": {
+      "text": [
+        "YouTube Music"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option6": {
+      "text": [
+        "SoundCloud"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option7": {
+      "text": [
+        "Shazam"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option8": {
+      "text": [
+        "Deezer"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option9": {
+      "text": [
+        "Qobuz"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option10": {
+      "text": [
+        "iHeartRadio"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option11": {
+      "text": [
+        "iTunes Store"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option12": {
+      "text": [
+        "HyperFollow"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option13": {
+      "text": [
+        "TIDAL"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option14": {
+      "text": [
+        "YouTube"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option15": {
+      "text": [
+        "Vevo"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option16": {
+      "text": [
+        "TikTok"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option17": {
+      "text": [
+        "Facebook"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option18": {
+      "text": [
+        "X"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option19": {
+      "text": [
+        "Kyomi Studios"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option20": {
+      "text": [
+        "Pandora"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option21": {
+      "text": [
+        "Boomplay"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option22": {
+      "text": [
+        "Audiomack"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option23": {
+      "text": [
+        "JOOX"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option24": {
+      "text": [
+        "KKBOX"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option25": {
+      "text": [
+        "JioSaavn"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option26": {
+      "text": [
+        "Anghami"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option27": {
+      "text": [
+        "Claro música"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option28": {
+      "text": [
+        "NetEase Cloud Music"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option29": {
+      "text": [
+        "QQ Music"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option30": {
+      "text": [
+        "Kugou Music"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option31": {
+      "text": [
+        "Kuwo Music"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option32": {
+      "text": [
+        "WeSing"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option33": {
+      "text": [
+        "Pretzel"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option34": {
+      "text": [
+        "TouchTunes"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option35": {
+      "text": [
+        "Snapchat"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option36": {
+      "text": [
+        "CapCut"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option37": {
+      "text": [
+        "Luna · 汽水音乐"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option38": {
+      "text": [
+        "Instagram Reels"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option39": {
+      "text": [
+        "DistroVid Gallery"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option40": {
+      "text": [
+        "Movistar Música"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option41": {
+      "text": [
+        "Lola Music"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option42": {
+      "text": [
+        "Beatport"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label1.select1.option43": {
+      "text": [
+        "Other"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label2": {
+      "text": [
+        "Country or region"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label3": {
+      "text": [
+        "Release"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label4": {
+      "text": [
+        "Report type"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label4.select1.option1": {
+      "text": [
+        "Newly discovered release"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label4.select1.option2": {
+      "text": [
+        "Missing release"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label4.select1.option3": {
+      "text": [
+        "Wrong artist"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label4.select1.option4": {
+      "text": [
+        "Broken link"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label4.select1.option5": {
+      "text": [
+        "Regional restriction"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label4.select1.option6": {
+      "text": [
+        "Incorrect artwork"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label4.select1.option7": {
+      "text": [
+        "Incorrect metadata"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label4.select1.option8": {
+      "text": [
+        "Other issue"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label5": {
+      "text": [
+        "Correct public URL (optional)"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label5.input1": {
+      "attrs": {
+        "placeholder": "https://"
+      }
+    },
+    "links.en.html1.body1.dialog1.form1.label6": {
+      "text": [
+        "Comments (optional)"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.label7": {
+      "text": [
+        "Contact email (optional)"
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.p2": {
+      "text": [
+        "Use public links only. Leave out passwords, personal records and private links. The team reviews every suggestion before changing the directory."
+      ]
+    },
+    "links.en.html1.body1.dialog1.form1.button2": {
+      "text": [
+        "Prepare message"
+      ]
+    },
+    "links.en.#ready.label1": {
+      "text": [
+        "Review and copy"
+      ]
+    },
+    "links.en.#reportCopy": {
+      "text": [
+        "Copy report"
+      ]
+    },
+    "links.en.#ready.a1": {
+      "text": [
+        "Messenger"
+      ],
+      "attrs": {
+        "href": "https://m.me/kyomikurose"
+      }
+    },
+    "links.en.#ready.p1": {
+      "text": [
+        "Paste the report into KYOMI’s chat and send. Sign-in may be required. If chat is unavailable, ",
+        " and choose Message."
+      ]
+    },
+    "links.en.#ready.p1.a1": {
+      "text": [
+        "visit Facebook"
+      ],
+      "attrs": {
+        "href": "/facebook"
+      }
+    },
+    "links.ja.html1.head1.title1": {
+      "text": [
+        "KYOMI | 配信先一覧"
+      ]
+    },
+    "links.ja.html1.head1.meta3": {
+      "attrs": {
+        "content": "Discover Kyomi Kurose, Japanese virtual recording artist. Choose a music service, find individual releases and create with KYOMI."
+      }
+    },
+    "links.ja.html1.head1.meta4": {
+      "attrs": {
+        "content": "https://kyomikurose.com/dual-persona-landscape.webp"
+      }
+    },
+    "links.ja.html1.body1.header1.a1": {
+      "text": [
+        "KYOMI"
+      ],
+      "attrs": {
+        "href": "/ja/"
+      }
+    },
+    "links.ja.html1.body1.header1.a2": {
+      "text": [
+        "ホームへ"
+      ],
+      "attrs": {
+        "href": "/ja/"
+      }
+    },
+    "links.ja.html1.body1.header1.div1": {
+      "text": [
+        " / "
+      ]
+    },
+    "links.ja.html1.body1.header1.div1.a1": {
+      "text": [
+        "EN"
+      ],
+      "attrs": {
+        "href": "/en/"
+      }
+    },
+    "links.ja.html1.body1.header1.div1.a2": {
+      "text": [
+        "日本語"
+      ],
+      "attrs": {
+        "href": "/ja/"
+      }
+    },
+    "links.ja.html1.body1.header1.div2": {
+      "attrs": {
+        "aria-label": "表示テーマ"
+      }
+    },
+    "links.ja.#light": {
+      "text": [
+        "Yang"
+      ]
+    },
+    "links.ja.#dark": {
+      "text": [
+        "Yin"
+      ]
+    },
+    "links.ja.html1.body1.main1.div1.div1.h11": {
+      "text": [
+        "音楽は、"
+      ]
+    },
+    "links.ja.html1.body1.main1.div1.div1.h11.em1": {
+      "text": [
+        "国境を越えて。"
+      ]
+    },
+    "links.ja.html1.body1.main1.div1.div1.p1": {
+      "text": [
+        "お気に入りの配信サービスでKYOMIを聴こう。"
+      ]
+    },
+    "links.ja.#listen.div1.h21": {
+      "text": [
+        "今すぐ聴く"
+      ]
+    },
+    "links.ja.#listen.div1.a1": {
+      "text": [
+        "楽曲を選ぶ ↓"
+      ],
+      "attrs": {
+        "href": "#singles"
+      }
+    },
+    "links.ja.#listen.div2.a1": {
+      "text": [
+        "Spotify"
+      ],
+      "attrs": {
+        "href": "/spotify"
+      }
+    },
+    "links.ja.#listen.div2.a1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/spotify.svg"
+      }
+    },
+    "links.ja.#listen.div2.a1.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.ja.#listen.div2.a2": {
+      "text": [
+        "Apple Music"
+      ],
+      "attrs": {
+        "href": "/applemusic"
+      }
+    },
+    "links.ja.#listen.div2.a2.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/applemusic.svg"
+      }
+    },
+    "links.ja.#listen.div2.a2.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.ja.#listen.div2.a3": {
+      "text": [
+        "Amazon Music"
+      ],
+      "attrs": {
+        "href": "/amazonmusic"
+      }
+    },
+    "links.ja.#listen.div2.a3.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/amazon.svg"
+      }
+    },
+    "links.ja.#listen.div2.a3.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.ja.#listen.div2.a4": {
+      "text": [
+        "YouTube Music"
+      ],
+      "attrs": {
+        "href": "/youtubemusic"
+      }
+    },
+    "links.ja.#listen.div2.a4.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/youtubemusic.svg"
+      }
+    },
+    "links.ja.#listen.div2.a4.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.ja.#listen.div2.a5": {
+      "text": [
+        "SoundCloud"
+      ],
+      "attrs": {
+        "href": "/soundcloud"
+      }
+    },
+    "links.ja.#listen.div2.a5.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/soundcloud.svg"
+      }
+    },
+    "links.ja.#listen.div2.a5.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.ja.#listen.div2.a6": {
+      "text": [
+        "Shazam"
+      ],
+      "attrs": {
+        "href": "/shazam"
+      }
+    },
+    "links.ja.#listen.div2.a6.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/shazam.svg"
+      }
+    },
+    "links.ja.#listen.div2.a6.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.ja.#singles.h21": {
+      "text": [
+        "楽曲別リンク"
+      ]
+    },
+    "links.ja.#singles.p1": {
+      "text": [
+        "曲を選ぶと、Deezer、Qobuz、iHeartRadioなどの配信先が表示されます。"
+      ]
+    },
+    "links.ja.#singles.button1": {
+      "text": [
+        "リンクの不備を報告"
+      ]
+    },
+    "links.ja.#create.div1.h21": {
+      "text": [
+        "KYOMIと一緒に作ろう"
+      ]
+    },
+    "links.ja.#create.div1.p1": {
+      "text": [
+        "KYOMIの楽曲で、自分らしい動画を作ってみませんか。TikTokでは、対象の投稿から楽曲の音源を選べます。"
+      ]
+    },
+    "links.ja.#create.div1.a1": {
+      "text": [
+        " TikTokでKYOMIを見る ↗"
+      ],
+      "attrs": {
+        "href": "/tiktok"
+      }
+    },
+    "links.ja.#create.div1.a1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/tiktok.svg"
+      }
+    },
+    "links.ja.#create.div2.a1": {
+      "text": [
+        " KYOMIのショート動画を見る "
+      ],
+      "attrs": {
+        "href": "/youtube/shorts"
+      }
+    },
+    "links.ja.#create.div2.a1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/youtube.svg"
+      }
+    },
+    "links.ja.#create.div2.a1.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.ja.#create.div2.p1": {
+      "text": [
+        "YouTubeのショート動画で音源をタップすると、ほかの動画も見られます。「このサウンドを使用」が表示されたらタップしてください。"
+      ]
+    },
+    "links.ja.#create.div2.p2": {
+      "text": [
+        "リールでは曲名とKYOMIで音楽を検索してください。使える音源は地域やアカウントによって異なります。"
+      ]
+    },
+    "links.ja.#follow.h21": {
+      "text": [
+        "KYOMIをフォロー"
+      ]
+    },
+    "links.ja.#follow.div1.a1": {
+      "text": [
+        "YouTube"
+      ],
+      "attrs": {
+        "href": "/youtube"
+      }
+    },
+    "links.ja.#follow.div1.a1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/youtube.svg"
+      }
+    },
+    "links.ja.#follow.div1.a1.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.ja.#follow.div1.a2": {
+      "text": [
+        "Vevo"
+      ],
+      "attrs": {
+        "href": "/vevo"
+      }
+    },
+    "links.ja.#follow.div1.a2.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/vevo.png"
+      }
+    },
+    "links.ja.#follow.div1.a2.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.ja.#follow.div1.a3": {
+      "text": [
+        "TikTok"
+      ],
+      "attrs": {
+        "href": "/tiktok"
+      }
+    },
+    "links.ja.#follow.div1.a3.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/tiktok.svg"
+      }
+    },
+    "links.ja.#follow.div1.a3.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.ja.#follow.div1.a4": {
+      "text": [
+        "Instagram"
+      ],
+      "attrs": {
+        "href": "/instagram"
+      }
+    },
+    "links.ja.#follow.div1.a4.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/instagram.svg"
+      }
+    },
+    "links.ja.#follow.div1.a4.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.ja.#follow.div1.a5": {
+      "text": [
+        "Facebook"
+      ],
+      "attrs": {
+        "href": "/facebook"
+      }
+    },
+    "links.ja.#follow.div1.a5.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/facebook.svg"
+      }
+    },
+    "links.ja.#follow.div1.a5.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.ja.#follow.div1.a6": {
+      "attrs": {
+        "aria-label": "X",
+        "href": "/x"
+      }
+    },
+    "links.ja.#follow.div1.a6.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/x.svg"
+      }
+    },
+    "links.ja.#follow.div1.a6.span1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "links.ja.#discover.details1.summary1": {
+      "text": [
+        "もっとKYOMIを探す"
+      ]
+    },
+    "links.ja.#discover.details1.p1": {
+      "text": [
+        "以下の配信先は確認中です。国やサービスによって配信状況が異なります。選んだ曲を検索し、アーティスト名を確認してからお知らせください。"
+      ]
+    },
+    "links.ja.#discover.details1.label1": {
+      "text": [
+        "検索キーワード"
+      ]
+    },
+    "links.ja.#copy": {
+      "text": [
+        "コピー"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li1.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/pandora.svg"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li1.div1.strong1": {
+      "text": [
+        "Pandora"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li1.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li1.div2.a1": {
+      "text": [
+        "検索 ↗"
+      ],
+      "attrs": {
+        "href": "/pandora"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li1.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li1.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li2.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/boomplay.ico"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li2.div1.strong1": {
+      "text": [
+        "Boomplay"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li2.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li2.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/boomplay"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li2.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li2.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li3.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/audiomack.svg"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li3.div1.strong1": {
+      "text": [
+        "Audiomack"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li3.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li3.div2.a1": {
+      "text": [
+        "検索 ↗"
+      ],
+      "attrs": {
+        "href": "/audiomack"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li3.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li3.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li4.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/joox.ico"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li4.div1.strong1": {
+      "text": [
+        "JOOX"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li4.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li4.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/joox"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li4.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li4.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li5.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/kkbox.ico"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li5.div1.strong1": {
+      "text": [
+        "KKBOX"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li5.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li5.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/kkbox"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li5.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li5.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li6.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/jiosaavn.ico"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li6.div1.strong1": {
+      "text": [
+        "JioSaavn"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li6.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li6.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/jiosaavn"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li6.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li6.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li7.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/anghami.jpeg"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li7.div1.strong1": {
+      "text": [
+        "Anghami"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li7.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li7.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/anghami"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li7.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li7.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li8.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/claro.png"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li8.div1.strong1": {
+      "text": [
+        "Claro música"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li8.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li8.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/claro"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li8.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li8.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li9.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/neteasecloudmusic.svg"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li9.div1.strong1": {
+      "text": [
+        "NetEase Cloud Music"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li9.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li9.div2.a1": {
+      "text": [
+        "検索 ↗"
+      ],
+      "attrs": {
+        "href": "/netease"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li9.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li9.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li10.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/qq.ico"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li10.div1.strong1": {
+      "text": [
+        "QQ Music"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li10.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li10.div2.a1": {
+      "text": [
+        "検索 ↗"
+      ],
+      "attrs": {
+        "href": "/qq"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li10.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li10.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li11.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/kugou.jpeg"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li11.div1.strong1": {
+      "text": [
+        "Kugou Music"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li11.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li11.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/kugou"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li11.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li11.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li12.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/kuwo.png"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li12.div1.strong1": {
+      "text": [
+        "Kuwo Music"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li12.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li12.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/kuwo"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li12.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li12.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li13.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/wesing.png"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li13.div1.strong1": {
+      "text": [
+        "WeSing"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li13.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li13.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/wesing"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li13.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li13.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li14.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/pretzel.ico"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li14.div1.strong1": {
+      "text": [
+        "Pretzel"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li14.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li14.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/pretzel"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li14.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li14.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li15.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/touchtunes.png"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li15.div1.strong1": {
+      "text": [
+        "TouchTunes"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li15.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li15.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/touchtunes"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li15.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li15.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li16.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/snapchat.svg"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li16.div1.strong1": {
+      "text": [
+        "Snapchat"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li16.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li16.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/snapchat"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li16.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li16.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li17.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/capcut.ico"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li17.div1.strong1": {
+      "text": [
+        "CapCut"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li17.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li17.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/capcut"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li17.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li17.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li18.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/luna.png"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li18.div1.strong1": {
+      "text": [
+        "Luna · 汽水音乐"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li18.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li18.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/luna"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li18.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li18.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li19.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/instagram.svg"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li19.div1.strong1": {
+      "text": [
+        "Instagram Reels"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li19.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li19.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/reels"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li19.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li19.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li20.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/hyperfollow.ico"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li20.div1.strong1": {
+      "text": [
+        "DistroVid Gallery"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li20.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li20.div2.a1": {
+      "text": [
+        "DistroVidについて ↗"
+      ],
+      "attrs": {
+        "href": "/distrovid"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li20.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li20.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li21.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/movistar.jpeg"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li21.div1.strong1": {
+      "text": [
+        "Movistar Música"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li21.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li21.div2.a1": {
+      "text": [
+        "App Store · CO ↗"
+      ],
+      "attrs": {
+        "href": "/movistar"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li21.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li21.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li22.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/lola.jpeg"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li22.div1.strong1": {
+      "text": [
+        "Lola Music"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li22.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li22.div2.a1": {
+      "text": [
+        "App Store · CO ↗"
+      ],
+      "attrs": {
+        "href": "/lola"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li22.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li22.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li23.div1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/beatport.svg"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li23.div1.strong1": {
+      "text": [
+        "Beatport"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li23.div1.small1": {
+      "text": [
+        "確認中"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li23.div2.a1": {
+      "text": [
+        "サービスを開く ↗"
+      ],
+      "attrs": {
+        "href": "/beatport"
+      }
+    },
+    "links.ja.#discover.details1.ul1.li23.div2.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#discover.details1.ul1.li23.div2.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.#help.h21": {
+      "text": [
+        "楽曲探しにご協力ください"
+      ]
+    },
+    "links.ja.#help.p1": {
+      "text": [
+        "ほかの配信先やリンクの不備を見つけたら、詳細をお知らせください。"
+      ]
+    },
+    "links.ja.#help.button1": {
+      "text": [
+        "KYOMIを見つけたら"
+      ]
+    },
+    "links.ja.#help.button2": {
+      "text": [
+        "問題を報告"
+      ]
+    },
+    "links.ja.html1.body1.footer1.small1": {
+      "text": [
+        "KYOMIを支えるスタジオ"
+      ]
+    },
+    "links.ja.html1.body1.footer1.h21": {
+      "text": [
+        "KYOMI STUDIOS"
+      ]
+    },
+    "links.ja.html1.body1.footer1.p1": {
+      "text": [
+        "音楽と想像力、テクノロジーが出会う場所。"
+      ]
+    },
+    "links.ja.html1.body1.footer1.p2": {
+      "text": [
+        "独立系レーベル兼クリエイティブスタジオ"
+      ]
+    },
+    "links.ja.html1.body1.footer1.a1": {
+      "text": [
+        " Kyomi Studiosとつながる ↗"
+      ],
+      "attrs": {
+        "href": "https://www.linkedin.com/company/kyomistudios/"
+      }
+    },
+    "links.ja.html1.body1.footer1.a1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/linkedin.svg"
+      }
+    },
+    "links.ja.html1.body1.footer1.p3.a1": {
+      "text": [
+        "Messenger"
+      ],
+      "attrs": {
+        "href": "https://m.me/kyomikurose"
+      }
+    },
+    "links.ja.html1.body1.footer1.p3.a2": {
+      "text": [
+        "メール"
+      ],
+      "attrs": {
+        "href": "mailto:kyomikurose@gmail.com"
+      }
+    },
+    "links.ja.html1.body1.footer1.p4": {
+      "text": [
+        "黒瀬キョウミは日本のバーチャルアーティストです。"
+      ]
+    },
+    "links.ja.html1.body1.footer1.a2": {
+      "text": [
+        "ホームに戻る"
+      ],
+      "attrs": {
+        "href": "/ja/"
+      }
+    },
+    "links.ja.#close": {
+      "text": [
+        "×"
+      ],
+      "attrs": {
+        "aria-label": "報告画面を閉じる"
+      }
+    },
+    "links.ja.#title": {
+      "text": [
+        "情報を送る"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.p1": {
+      "text": [
+        "Kyomi Studios宛てのメッセージを作成します。Messengerに貼り付けて送信するまでは、何も送られません。"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1": {
+      "text": [
+        "サービス"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option1": {
+      "text": [
+        "サービスを選択"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option2": {
+      "text": [
+        "Spotify"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option3": {
+      "text": [
+        "Apple Music"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option4": {
+      "text": [
+        "Amazon Music"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option5": {
+      "text": [
+        "YouTube Music"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option6": {
+      "text": [
+        "SoundCloud"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option7": {
+      "text": [
+        "Shazam"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option8": {
+      "text": [
+        "Deezer"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option9": {
+      "text": [
+        "Qobuz"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option10": {
+      "text": [
+        "iHeartRadio"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option11": {
+      "text": [
+        "iTunes Store"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option12": {
+      "text": [
+        "HyperFollow"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option13": {
+      "text": [
+        "TIDAL"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option14": {
+      "text": [
+        "YouTube"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option15": {
+      "text": [
+        "Vevo"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option16": {
+      "text": [
+        "TikTok"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option17": {
+      "text": [
+        "Facebook"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option18": {
+      "text": [
+        "X"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option19": {
+      "text": [
+        "Kyomi Studios"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option20": {
+      "text": [
+        "Pandora"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option21": {
+      "text": [
+        "Boomplay"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option22": {
+      "text": [
+        "Audiomack"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option23": {
+      "text": [
+        "JOOX"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option24": {
+      "text": [
+        "KKBOX"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option25": {
+      "text": [
+        "JioSaavn"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option26": {
+      "text": [
+        "Anghami"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option27": {
+      "text": [
+        "Claro música"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option28": {
+      "text": [
+        "NetEase Cloud Music"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option29": {
+      "text": [
+        "QQ Music"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option30": {
+      "text": [
+        "Kugou Music"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option31": {
+      "text": [
+        "Kuwo Music"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option32": {
+      "text": [
+        "WeSing"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option33": {
+      "text": [
+        "Pretzel"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option34": {
+      "text": [
+        "TouchTunes"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option35": {
+      "text": [
+        "Snapchat"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option36": {
+      "text": [
+        "CapCut"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option37": {
+      "text": [
+        "Luna · 汽水音乐"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option38": {
+      "text": [
+        "Instagram Reels"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option39": {
+      "text": [
+        "DistroVid Gallery"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option40": {
+      "text": [
+        "Movistar Música"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option41": {
+      "text": [
+        "Lola Music"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option42": {
+      "text": [
+        "Beatport"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label1.select1.option43": {
+      "text": [
+        "その他"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label2": {
+      "text": [
+        "国・地域"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label3": {
+      "text": [
+        "楽曲"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label4": {
+      "text": [
+        "報告の種類"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label4.select1.option1": {
+      "text": [
+        "新たに見つけた楽曲"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label4.select1.option2": {
+      "text": [
+        "楽曲が見つからない"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label4.select1.option3": {
+      "text": [
+        "アーティストが違う"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label4.select1.option4": {
+      "text": [
+        "リンク切れ"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label4.select1.option5": {
+      "text": [
+        "地域制限"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label4.select1.option6": {
+      "text": [
+        "ジャケットが違う"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label4.select1.option7": {
+      "text": [
+        "楽曲情報の誤り"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label4.select1.option8": {
+      "text": [
+        "その他の問題"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label5": {
+      "text": [
+        "正しい公開URL（任意）"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label5.input1": {
+      "attrs": {
+        "placeholder": "https://"
+      }
+    },
+    "links.ja.html1.body1.dialog1.form1.label6": {
+      "text": [
+        "コメント（任意）"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.label7": {
+      "text": [
+        "連絡先メールアドレス（任意）"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.p2": {
+      "text": [
+        "公開リンクのみご記入ください。パスワード、個人情報、非公開リンクは記入しないでください。内容を確認のうえ、掲載情報を更新します。"
+      ]
+    },
+    "links.ja.html1.body1.dialog1.form1.button2": {
+      "text": [
+        "メッセージを作成"
+      ]
+    },
+    "links.ja.#ready.label1": {
+      "text": [
+        "内容を確認してコピー"
+      ]
+    },
+    "links.ja.#reportCopy": {
+      "text": [
+        "報告をコピー"
+      ]
+    },
+    "links.ja.#ready.a1": {
+      "text": [
+        "Messenger"
+      ],
+      "attrs": {
+        "href": "https://m.me/kyomikurose"
+      }
+    },
+    "links.ja.#ready.p1": {
+      "text": [
+        "KYOMIのチャットに貼り付けて送信してください。ログインが必要な場合があります。チャットが開けない場合は、 ",
+        " で「メッセージ」を選んでください。"
+      ]
+    },
+    "links.ja.#ready.p1.a1": {
+      "text": [
+        "Facebook"
+      ],
+      "attrs": {
+        "href": "/facebook"
+      }
+    },
+    "journal.en.html1.head1.title1": {
+      "text": [
+        "In Her Own Words | KYOMI"
+      ]
+    },
+    "journal.en.html1.head1.meta3": {
+      "attrs": {
+        "content": "Discover Kyomi Kurose, Japanese virtual recording artist. Listen to Christmas Looks Good on Me and Everything But Me."
+      }
+    },
+    "journal.en.html1.head1.meta4": {
+      "attrs": {
+        "content": "https://kyomikurose.com/dual-persona-landscape.webp"
+      }
+    },
+    "journal.en.html1.body1.header1.strong1.a1": {
+      "text": [
+        "KYOMI"
+      ],
+      "attrs": {
+        "href": "/en/"
+      }
+    },
+    "journal.en.html1.body1.header1.nav1.a1": {
+      "text": [
+        "Music"
+      ],
+      "attrs": {
+        "href": "/en/#releases"
+      }
+    },
+    "journal.en.html1.body1.header1.nav1.a2": {
+      "text": [
+        "Videos"
+      ],
+      "attrs": {
+        "href": "/en/#video"
+      }
+    },
+    "journal.en.html1.body1.header1.nav1.a3": {
+      "text": [
+        "About"
+      ],
+      "attrs": {
+        "href": "/en/#about"
+      }
+    },
+    "journal.en.html1.body1.header1.nav1.a4": {
+      "text": [
+        "Gallery"
+      ],
+      "attrs": {
+        "href": "/en/#gallery"
+      }
+    },
+    "journal.en.html1.body1.header1.nav1.a5": {
+      "text": [
+        "In Her Own Words"
+      ],
+      "attrs": {
+        "href": "/in-her-own-words/"
+      }
+    },
+    "journal.en.html1.body1.header1.nav1.a6": {
+      "text": [
+        "All links"
+      ],
+      "attrs": {
+        "href": "/links/"
+      }
+    },
+    "journal.en.html1.body1.header1.div1": {
+      "text": [
+        " / "
+      ]
+    },
+    "journal.en.html1.body1.header1.div1.a1": {
+      "text": [
+        "EN"
+      ],
+      "attrs": {
+        "href": "/en/"
+      }
+    },
+    "journal.en.html1.body1.header1.div1.a2": {
+      "text": [
+        "日本語"
+      ],
+      "attrs": {
+        "href": "/ja/"
+      }
+    },
+    "journal.en.html1.body1.header1.aside1.span1": {
+      "text": [
+        " Yang"
+      ]
+    },
+    "journal.en.html1.body1.header1.aside1.span2": {
+      "text": [
+        " Yin"
+      ]
+    },
+    "journal.en.html1.body1.header1.i1": {
+      "attrs": {
+        "aria-label": "Menu"
+      }
+    },
+    "journal.en.html1.body1.div1.div1.h11": {
+      "text": [
+        "In Her Own Words"
+      ]
+    },
+    "journal.en.html1.body1.div1.div1.p1": {
+      "text": [
+        "The music and her two sides, told in KYOMI’s own words."
+      ]
+    },
+    "journal.en.#quiet.a1": {
+      "text": [
+        "Back home"
+      ],
+      "attrs": {
+        "href": "/en/"
+      }
+    },
+    "journal.en.html1.body1.footer1.strong1": {
+      "text": [
+        "KYOMI"
+      ]
+    },
+    "journal.en.html1.body1.footer1.div1.a1": {
+      "attrs": {
+        "aria-label": "YouTube",
+        "href": "/youtube"
+      }
+    },
+    "journal.en.html1.body1.footer1.div1.a2": {
+      "attrs": {
+        "aria-label": "TikTok",
+        "href": "/tiktok"
+      }
+    },
+    "journal.en.html1.body1.footer1.div1.a3": {
+      "attrs": {
+        "aria-label": "Instagram",
+        "href": "/instagram"
+      }
+    },
+    "journal.en.html1.body1.footer1.div1.a4": {
+      "attrs": {
+        "aria-label": "Facebook",
+        "href": "/facebook"
+      }
+    },
+    "journal.en.html1.body1.footer1.div1.a5": {
+      "attrs": {
+        "aria-label": "X",
+        "href": "/x"
+      }
+    },
+    "journal.en.html1.body1.footer1.a1": {
+      "attrs": {
+        "href": "/links"
+      }
+    },
+    "journal.en.html1.body1.footer1.a1.b1": {
+      "text": [
+        "All links"
+      ]
+    },
+    "journal.en.html1.body1.footer1.small1": {
+      "text": [
+        "© 2026 "
+      ]
+    },
+    "journal.en.html1.body1.footer1.small1.a1": {
+      "text": [
+        "Kyomi Studios"
+      ],
+      "attrs": {
+        "href": "/studio"
+      }
+    },
+    "journal.ja.html1.head1.title1": {
+      "text": [
+        "キョウミのことば | KYOMI"
+      ]
+    },
+    "journal.ja.html1.head1.meta3": {
+      "attrs": {
+        "content": "Discover Kyomi Kurose, Japanese virtual recording artist. Listen to Christmas Looks Good on Me and Everything But Me."
+      }
+    },
+    "journal.ja.html1.head1.meta4": {
+      "attrs": {
+        "content": "https://kyomikurose.com/dual-persona-landscape.webp"
+      }
+    },
+    "journal.ja.html1.body1.header1.strong1.a1": {
+      "text": [
+        "KYOMI"
+      ],
+      "attrs": {
+        "href": "/ja/"
+      }
+    },
+    "journal.ja.html1.body1.header1.nav1.a1": {
+      "text": [
+        "音楽"
+      ],
+      "attrs": {
+        "href": "/ja/#releases"
+      }
+    },
+    "journal.ja.html1.body1.header1.nav1.a2": {
+      "text": [
+        "映像"
+      ],
+      "attrs": {
+        "href": "/ja/#video"
+      }
+    },
+    "journal.ja.html1.body1.header1.nav1.a3": {
+      "text": [
+        "プロフィール"
+      ],
+      "attrs": {
+        "href": "/ja/#about"
+      }
+    },
+    "journal.ja.html1.body1.header1.nav1.a4": {
+      "text": [
+        "ギャラリー"
+      ],
+      "attrs": {
+        "href": "/ja/#gallery"
+      }
+    },
+    "journal.ja.html1.body1.header1.nav1.a5": {
+      "text": [
+        "キョウミのことば"
+      ],
+      "attrs": {
+        "href": "/ja/in-her-own-words/"
+      }
+    },
+    "journal.ja.html1.body1.header1.nav1.a6": {
+      "text": [
+        "すべてのリンク"
+      ],
+      "attrs": {
+        "href": "/ja/links/"
+      }
+    },
+    "journal.ja.html1.body1.header1.div1": {
+      "text": [
+        " / "
+      ]
+    },
+    "journal.ja.html1.body1.header1.div1.a1": {
+      "text": [
+        "EN"
+      ],
+      "attrs": {
+        "href": "/en/"
+      }
+    },
+    "journal.ja.html1.body1.header1.div1.a2": {
+      "text": [
+        "日本語"
+      ],
+      "attrs": {
+        "href": "/ja/"
+      }
+    },
+    "journal.ja.html1.body1.header1.aside1.span1": {
+      "text": [
+        " Yang"
+      ]
+    },
+    "journal.ja.html1.body1.header1.aside1.span2": {
+      "text": [
+        " Yin"
+      ]
+    },
+    "journal.ja.html1.body1.header1.i1": {
+      "attrs": {
+        "aria-label": "メニュー"
+      }
+    },
+    "journal.ja.html1.body1.div1.div1.h11": {
+      "text": [
+        "キョウミのことば"
+      ]
+    },
+    "journal.ja.html1.body1.div1.div1.p1": {
+      "text": [
+        "音楽のこと、ふたつの顔のこと。キョウミが自分のことばで語ります。"
+      ]
+    },
+    "journal.ja.#quiet.a1": {
+      "text": [
+        "ホームへ"
+      ],
+      "attrs": {
+        "href": "/ja/"
+      }
+    },
+    "journal.ja.html1.body1.footer1.strong1": {
+      "text": [
+        "KYOMI"
+      ]
+    },
+    "journal.ja.html1.body1.footer1.div1.a1": {
+      "attrs": {
+        "aria-label": "YouTube",
+        "href": "/youtube"
+      }
+    },
+    "journal.ja.html1.body1.footer1.div1.a2": {
+      "attrs": {
+        "aria-label": "TikTok",
+        "href": "/tiktok"
+      }
+    },
+    "journal.ja.html1.body1.footer1.div1.a3": {
+      "attrs": {
+        "aria-label": "Instagram",
+        "href": "/instagram"
+      }
+    },
+    "journal.ja.html1.body1.footer1.div1.a4": {
+      "attrs": {
+        "aria-label": "Facebook",
+        "href": "/facebook"
+      }
+    },
+    "journal.ja.html1.body1.footer1.div1.a5": {
+      "attrs": {
+        "aria-label": "X",
+        "href": "/x"
+      }
+    },
+    "journal.ja.html1.body1.footer1.a1": {
+      "attrs": {
+        "href": "/ja/links/"
+      }
+    },
+    "journal.ja.html1.body1.footer1.a1.b1": {
+      "text": [
+        "すべてのリンク"
+      ]
+    },
+    "journal.ja.html1.body1.footer1.small1": {
+      "text": [
+        "© 2026 "
+      ]
+    },
+    "journal.ja.html1.body1.footer1.small1.a1": {
+      "text": [
+        "Kyomi Studios"
+      ],
+      "attrs": {
+        "href": "/studio"
+      }
+    },
+    "unlisted-asmara.en.html1.head1.title1": {
+      "text": [
+        "A-S-M-Ara | KYOMI"
+      ]
+    },
+    "unlisted-asmara.en.html1.head1.meta4": {
+      "attrs": {
+        "content": "Listen to A-S-M-Ara by KYOMI."
+      }
+    },
+    "unlisted-asmara.en.html1.body1.header1.span1": {
+      "text": [
+        "KYOMI"
+      ]
+    },
+    "unlisted-asmara.en.html1.body1.main1.figure1.img1": {
+      "attrs": {
+        "alt": "KYOMI A-S-M-Ara official single cover",
+        "src": "/asmara/cover.jpg"
+      }
+    },
+    "unlisted-asmara.en.html1.body1.main1.section1.p1": {
+      "text": [
+        "KYOMI · New single"
+      ]
+    },
+    "unlisted-asmara.en.html1.body1.main1.section1.h11": {
+      "text": [
+        "A-S-M-Ara"
+      ]
+    },
+    "unlisted-asmara.en.html1.body1.main1.section1.p2": {
+      "text": [
+        "Listen on your favorite music service."
+      ]
+    },
+    "unlisted-asmara.en.html1.body1.main1.section1.div1.a1": {
+      "attrs": {
+        "href": "https://open.spotify.com/track/4700VhGGOJTsCITlu2uZmm"
+      }
+    },
+    "unlisted-asmara.en.html1.body1.main1.section1.div1.a1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/spotify.svg"
+      }
+    },
+    "unlisted-asmara.en.html1.body1.main1.section1.div1.a1.span1": {
+      "text": [
+        "Listen on Spotify"
+      ]
+    },
+    "unlisted-asmara.en.html1.body1.main1.section1.div1.a1.i1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "unlisted-asmara.en.html1.body1.main1.section1.div1.a2": {
+      "attrs": {
+        "href": "https://music.apple.com/us/album/a-s-m-ara-single/6850575629?i=6850575630"
+      }
+    },
+    "unlisted-asmara.en.html1.body1.main1.section1.div1.a2.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/applemusic.svg"
+      }
+    },
+    "unlisted-asmara.en.html1.body1.main1.section1.div1.a2.span1": {
+      "text": [
+        "Listen on Apple Music"
+      ]
+    },
+    "unlisted-asmara.en.html1.body1.main1.section1.div1.a2.i1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "unlisted-asmara.en.html1.body1.footer1": {
+      "text": [
+        "KYOMI · Official release"
+      ]
+    },
+    "unlisted-big-talk.en.html1.head1.title1": {
+      "text": [
+        "Big Talk, Small Walk | KYOMI"
+      ]
+    },
+    "unlisted-big-talk.en.html1.head1.meta4": {
+      "attrs": {
+        "content": "Listen to Big Talk, Small Walk by KYOMI."
+      }
+    },
+    "unlisted-big-talk.en.html1.body1.header1.span1": {
+      "text": [
+        "KYOMI"
+      ]
+    },
+    "unlisted-big-talk.en.html1.body1.main1.figure1.img1": {
+      "attrs": {
+        "alt": "KYOMI Big Talk, Small Walk official single cover",
+        "src": "/big-talk/cover.jpg"
+      }
+    },
+    "unlisted-big-talk.en.html1.body1.main1.section1.p1": {
+      "text": [
+        "KYOMI · New single"
+      ]
+    },
+    "unlisted-big-talk.en.html1.body1.main1.section1.h11": {
+      "text": [
+        "Big Talk, Small Walk"
+      ]
+    },
+    "unlisted-big-talk.en.html1.body1.main1.section1.p2": {
+      "text": [
+        "Listen on your favorite music service."
+      ]
+    },
+    "unlisted-big-talk.en.html1.body1.main1.section1.div1.a1": {
+      "attrs": {
+        "href": "https://open.spotify.com/track/70zQswOK66fSLLT6faoHvq"
+      }
+    },
+    "unlisted-big-talk.en.html1.body1.main1.section1.div1.a1.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/spotify.svg"
+      }
+    },
+    "unlisted-big-talk.en.html1.body1.main1.section1.div1.a1.span1": {
+      "text": [
+        "Listen on Spotify"
+      ]
+    },
+    "unlisted-big-talk.en.html1.body1.main1.section1.div1.a1.i1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "unlisted-big-talk.en.html1.body1.main1.section1.div1.a2": {
+      "attrs": {
+        "href": "https://music.apple.com/us/album/big-talk-small-walk-single/6850575551?i=6850575552"
+      }
+    },
+    "unlisted-big-talk.en.html1.body1.main1.section1.div1.a2.img1": {
+      "attrs": {
+        "alt": "",
+        "src": "/marks/applemusic.svg"
+      }
+    },
+    "unlisted-big-talk.en.html1.body1.main1.section1.div1.a2.span1": {
+      "text": [
+        "Listen on Apple Music"
+      ]
+    },
+    "unlisted-big-talk.en.html1.body1.main1.section1.div1.a2.i1": {
+      "text": [
+        "↗"
+      ]
+    },
+    "unlisted-big-talk.en.html1.body1.footer1": {
+      "text": [
+        "KYOMI · Official release"
+      ]
+    }
+  },
+  "destinations": {
+    "/pandora/search/onemore": "https://www.pandora.com/search/One%20More%20KYOMI",
+    "/audiomack/search/onemore": "https://audiomack.com/search?q=One%20More%20KYOMI",
+    "/netease/search/onemore": "https://music.163.com/#/search/m/?s=One%20More%20KYOMI",
+    "/qq/search/onemore": "https://y.qq.com/n/ryqq/search?w=One%20More%20KYOMI",
+    "/hyperfollow/asmara": "https://distrokid.com/hyperfollow/kyomi4/a-s-m-ara",
+    "/hyperfollow/big-talk": "https://distrokid.com/hyperfollow/kyomi4/big-talk-small-walk",
+    "/tidal": "https://tidal.com/album/585285254/track/585285255",
+    "/messenger": "https://m.me/kyomikurose",
+    "/youtube/shorts": "https://www.youtube.com/@kyomikurose/shorts",
+    "/spotify": "https://open.spotify.com/artist/6F82BHtqwLCnMJuaITHzRQ",
+    "/applemusic": "https://music.apple.com/us/artist/kyomi/6840764708",
+    "/amazonmusic": "https://music.amazon.com/artists/B0HTR66B7Z?ref=dm_sh_izk7hOzXt02UZSUxkh9HpeC0t",
+    "/youtubemusic": "https://music.youtube.com/channel/UCbkpEfrJC-H0n_CL38Zkgrg",
+    "/soundcloud": "https://soundcloud.com/kyomikurose",
+    "/shazam": "https://www.shazam.com/artist/-/6840764708",
+    "/youtube": "https://www.youtube.com/channel/UCXj25lnB7yJkvmIm1x95QYQ",
+    "/youtube/christmas": "https://www.youtube.com/shorts/3Te9gmrbyaM",
+    "/vevo": "https://www.youtube.com/@KYOMIVEVO",
+    "/vevo/yang": "https://www.youtube.com/watch?v=mZfkN9ZzV_s",
+    "/tiktok": "https://www.tiktok.com/@kyomikurose",
+    "/instagram": "https://www.instagram.com/kyomikurose/",
+    "/facebook": "https://www.facebook.com/kyomikurose",
+    "/x": "https://x.com/kyomikurose",
+    "/studio": "https://www.linkedin.com/company/kyomistudios/",
+    "/pandora": "https://www.pandora.com/",
+    "/pandora/search/christmas": "https://www.pandora.com/search/Christmas%20Looks%20Good%20on%20Me%20KYOMI",
+    "/pandora/search/yang": "https://www.pandora.com/search/Everything%20But%20Me%20%28Yang%29%20KYOMI",
+    "/pandora/search/yin": "https://www.pandora.com/search/Everything%20But%20Me%20%28Yin%29%20KYOMI",
+    "/boomplay": "https://www.boomplay.com/",
+    "/audiomack": "https://audiomack.com/",
+    "/audiomack/search/christmas": "https://audiomack.com/search?q=Christmas%20Looks%20Good%20on%20Me%20KYOMI",
+    "/audiomack/search/yang": "https://audiomack.com/search?q=Everything%20But%20Me%20%28Yang%29%20KYOMI",
+    "/audiomack/search/yin": "https://audiomack.com/search?q=Everything%20But%20Me%20%28Yin%29%20KYOMI",
+    "/joox": "https://www.joox.com/",
+    "/kkbox": "https://play.kkbox.com/",
+    "/jiosaavn": "https://www.jiosaavn.com/",
+    "/anghami": "https://www.anghami.com/",
+    "/claro": "https://www.claromusica.com/",
+    "/netease": "https://music.163.com/",
+    "/netease/search/christmas": "https://music.163.com/#/search/m/?s=Christmas%20Looks%20Good%20on%20Me%20KYOMI",
+    "/netease/search/yang": "https://music.163.com/#/search/m/?s=Everything%20But%20Me%20%28Yang%29%20KYOMI",
+    "/netease/search/yin": "https://music.163.com/#/search/m/?s=Everything%20But%20Me%20%28Yin%29%20KYOMI",
+    "/qq": "https://y.qq.com/",
+    "/qq/search/christmas": "https://y.qq.com/n/ryqq/search?w=Christmas%20Looks%20Good%20on%20Me%20KYOMI",
+    "/qq/search/yang": "https://y.qq.com/n/ryqq/search?w=Everything%20But%20Me%20%28Yang%29%20KYOMI",
+    "/qq/search/yin": "https://y.qq.com/n/ryqq/search?w=Everything%20But%20Me%20%28Yin%29%20KYOMI",
+    "/kugou": "https://www.kugou.com/",
+    "/kuwo": "https://www.kuwo.cn/",
+    "/wesing": "https://www.wesingapp.com/",
+    "/pretzel": "https://www.pretzel.rocks/",
+    "/touchtunes": "https://www.touchtunes.com/",
+    "/snapchat": "https://www.snapchat.com/",
+    "/capcut": "https://www.capcut.com/",
+    "/luna": "https://www.qishui.com/",
+    "/reels": "https://www.instagram.com/reels/",
+    "/distrovid": "https://distrokid.com/distrovid/",
+    "/movistar": "https://apps.apple.com/co/app/movistar-m%C3%BAsica/id1342696843?uo=4",
+    "/lola": "https://apps.apple.com/co/app/lola-music/id1030390020?uo=4",
+    "/beatport": "https://www.beatport.com/"
+  }
+}
