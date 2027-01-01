@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "updated": "2027-01-01",
+  "releases": [
+    {
+      "id": "yin",
+      "published": true,
+      "title": "Everything But Me (Yin)",
+      "cover": "/KYOMI_Everything_But_Me_Yin_Cover_3000.webp",
+      "thumbnail": "/thumb-yin.webp",
+      "alt": {
+        "en": "Everything But Me (Yin) — black lace",
+        "ja": "Everything But Me (Yin) — 黒のレース"
+      },
+      "description": {
+        "en": [],
+        "ja": []
+      },
+      "homeServices": [
+        "spotify",
+        "tidal",
+        "youtube"
+      ],
+      "services": {
+        "spotify": {
+          "url": "https://open.spotify.com/track/0iUVgnofM6MSOJCEZTu398",
+          "label": {
+            "en": "Spotify",
+            "ja": "Spotify"
+          },
+          "icon": "/marks/spotify.svg"
+        },
+        "applemusic": {
+          "url": "https://music.apple.com/us/album/everything-but-me-yin/6843287280?i=6843287281",
+          "label": {
+            "en": "Apple Music",
+            "ja": "Apple Music"
+          },
+          "icon": "/marks/applemusic.svg"
+        },
+        "amazonmusic": {
+          "url": "https://music.amazon.com/albums/B0HTY1DMYK",
+          "label": {
+            "en": "Amazon Music",
+            "ja": "Amazon Music"
+          },
+          "icon": "/marks/amazon.svg"
+        },
+        "youtubemusic": {
+          "url": "https://music.youtube.com/browse/MPREb_PajCOl4sqWP",
+          "label": {
+            "en": "YouTube Music",
+            "ja": "YouTube Music"
+          },
+          "icon": "/marks/youtubemusic.svg"
+        },
+        "youtube": {
+          "url": "https://youtu.be/Mq2PxU2yYKU",
+          "label": {
+            "en": "Official music video",
+            "ja": "公式ミュージックビデオ"
+          },
+          "icon": "/marks/youtube.svg"
+        },
+        "soundcloud": {
+          "url": "https://soundcloud.com/kyomikurose/everything-but-me-yin",
+          "label": {
+            "en": "SoundCloud",
+            "ja": "SoundCloud"
+          },
+          "icon": "/marks/soundcloud.svg"
+        },
+        "shazam": {
+          "url": "https://www.shazam.com/song/6843287281/everything-but-me-yin",
+          "label": {
+            "en": "Shazam",
+            "ja": "Shazam"
+          },
+          "icon": "/marks/shazam.svg"
+        },
+        "deezer": {
+          "url": "https://www.deezer.com/us/album/1162925652",
+          "label": {
+            "en": "Deezer",
+            "ja": "Deezer"
+          },
+          "icon": "/marks/deezer.png"
+        },
+        "qobuz": {
+          "url": "https://open.qobuz.com/album/igdutloxz3jcf",
+          "label": {
+            "en": "Qobuz",
+            "ja": "Qobuz"
+          },
+          "icon": "/marks/qobuz.ico"
+        },
+        "iheart": {
+          "url": "https://www.iheart.com/artist/kyomi-33283887/albums/everything-but-me-yin-453196809/",
+          "label": {
+            "en": "iHeartRadio",
+            "ja": "iHeartRadio"
+          },
+          "icon": "/marks/iheartradio.svg"
+        },
+        "itunes": {
+          "url": "https://music.apple.com/us/album/everything-but-me-yin-single/6843287280?uo=4&app=itunes",
+          "label": {
+            "en": "iTunes Store",
+            "ja": "iTunes Store"
+          },
+          "icon": "/marks/itunes.svg"
+        },
+        "hyperfollow": {
+          "url": "https://distrokid.com/hyperfollow/kyomi4/everything-but-me-yin",
+          "label": {
+            "en": "HyperFollow",
+            "ja": "HyperFollow"
+          },
+          "icon": "/marks/hyperfollow.ico"
+        },
+        "tidal": {
+          "url": "https://tidal.com/album/585285254/track/585285255",
+          "label": {
+            "en": "TIDAL",
+            "ja": "TIDAL"
+          },
+          "icon": "/marks/tidal.svg"
+        }
+      },
+      "video": {
+        "url": "https://youtu.be/Mq2PxU2yYKU",
+        "thumbnail": "/official-video-yin.webp"
+      }
+    },
+    {
+      "id": "yang",
+      "published": true,
+      "title": "Everything But Me (Yang)",
+      "cover": "/KYOMI_Everything_But_Me_Yang_Cover_3000.webp",
+      "thumbnail": "/thumb-yang.webp",
+      "alt": {
+        "en": "Everything But Me (Yang) — white lace",
+        "ja": "Everything But Me (Yang) — 白のレース"
+      },
+      "description": {
+        "en": [],
+        "ja": []
+      },
+      "homeServices": [
+        "spotify",
+        "youtube"
+      ],
+      "services": {
+        "spotify": {
+          "url": "https://open.spotify.com/track/6OchzjXLOhU8o9enRKqrDq",
+          "label": {
+            "en": "Spotify",
+            "ja": "Spotify"
+          },
+          "icon": "/marks/spotify.svg"
+        },
+        "applemusic": {
+          "url": "https://music.apple.com/us/album/everything-but-me-yang/6840802032?i=6840802033",
+          "label": {
+            "en": "Apple Music",
+            "ja": "Apple Music"
+          },
+          "icon": "/marks/applemusic.svg"
+        },
+        "amazonmusic": {
+          "url": "https://music.amazon.com/albums/B0HT9FN8F4",
+          "label": {
+            "en": "Amazon Music",
+            "ja": "Amazon Music"
+          },
+          "icon": "/marks/amazon.svg"
+        },
+        "youtubemusic": {
+          "url": "https://music.youtube.com/browse/MPREb_eLuHBtzndVM",
+          "label": {
+            "en": "YouTube Music",
+            "ja": "YouTube Music"
+          },
+          "icon": "/marks/youtubemusic.svg"
+        },
+        "youtube": {
+          "url": "https://youtu.be/78pJdrjZAic",
+          "label": {
+            "en": "Official music video",
+            "ja": "公式ミュージックビデオ"
+          },
+          "icon": "/marks/youtube.svg"
+        },
+        "soundcloud": {
+          "url": "https://soundcloud.com/kyomikurose/everything-but-me-yang-3",
+          "label": {
+            "en": "SoundCloud",
+            "ja": "SoundCloud"
+          },
+          "icon": "/marks/soundcloud.svg"
+        },
+        "shazam": {
+          "url": "https://www.shazam.com/song/6840802033/everything-but-me-yang",
+          "label": {
+            "en": "Shazam",
+            "ja": "Shazam"
+          },
+          "icon": "/marks/shazam.svg"
+        },
+        "deezer": {
+          "url": "https://www.deezer.com/us/album/1158570781",
+          "label": {
+            "en": "Deezer",
+            "ja": "Deezer"
+          },
+          "icon": "/marks/deezer.png"
+        },
+        "qobuz": {
+          "url": "https://open.qobuz.com/album/c6mn13k34ym01",
+          "label": {
+            "en": "Qobuz",
+            "ja": "Qobuz"
+          },
+          "icon": "/marks/qobuz.ico"
+        },
+        "iheart": {
+          "url": "https://www.iheart.com/artist/kyomi-33283887/songs/everything-but-me-yang-451498252/",
+          "label": {
+            "en": "iHeartRadio",
+            "ja": "iHeartRadio"
+          },
+          "icon": "/marks/iheartradio.svg"
+        },
+        "itunes": {
+          "url": "https://music.apple.com/us/album/everything-but-me-yang-single/6840802032?uo=4&app=itunes",
+          "label": {
+            "en": "iTunes Store",
+            "ja": "iTunes Store"
+          },
+          "icon": "/marks/itunes.svg"
+        },
+        "hyperfollow": {
+          "url": "https://distrokid.com/hyperfollow/kyomi4/everything-but-me-yang",
+          "label": {
+            "en": "HyperFollow",
+            "ja": "HyperFollow"
+          },
+          "icon": "/marks/hyperfollow.ico"
+        },
+        "tidal": {
+          "url": "https://tidal.com/album/everything-but-me-yang/583383745",
+          "label": {
+            "en": "TIDAL",
+            "ja": "TIDAL"
+          },
+          "icon": "/marks/tidal.svg"
+        }
+      },
+      "video": {
+        "url": "https://youtu.be/78pJdrjZAic",
+        "thumbnail": "/official-video-yang.webp"
+      }
+    },
+    {
+      "id": "christmas",
+      "published": true,
+      "title": "Christmas Looks Good on Me",
+      "cover": "/christmas-portrait.webp",
+      "thumbnail": "/thumb-christmas.webp",
+      "alt": {
+        "en": "Kyomi in a Christmas portrait",
+        "ja": "クリスマスの装いのKYOMI"
+      },
+      "description": {
+        "en": [
+          "Holiday single"
+        ],
+        "ja": [
+          "ホリデーシングル"
+        ]
+      },
+      "homeServices": [
+        "spotify",
+        "applemusic",
+        "amazonmusic",
+        "tiktok"
+      ],
+      "services": {
+        "spotify": {
+          "url": "https://open.spotify.com/track/1EJADAnD0OTRRX9S77DQOU",
+          "label": {
+            "en": "Spotify",
+            "ja": "Spotify"
+          },
+          "icon": "/marks/spotify.svg"
+        },
+        "applemusic": {
+          "url": "https://music.apple.com/us/album/christmas-looks-good-on-me/6841752638?i=6841752639",
+          "label": {
+            "en": "Apple Music",
+            "ja": "Apple Music"
+          },
+          "icon": "/marks/applemusic.svg"
+        },
+        "amazonmusic": {
+          "url": "https://music.amazon.com/albums/B0HTHDRGHV",
+          "label": {
+            "en": "Amazon Music",
+            "ja": "Amazon Music"
+          },
+          "icon": "/marks/amazon.svg"
+        },
+        "youtubemusic": {
+          "url": "https://music.youtube.com/browse/MPREb_4h66zk3kad6",
+          "label": {
+            "en": "YouTube Music",
+            "ja": "YouTube Music"
+          },
+          "icon": "/marks/youtubemusic.svg"
+        },
+        "soundcloud": {
+          "url": "https://soundcloud.com/kyomikurose/christmas-looks-good-on-me",
+          "label": {
+            "en": "SoundCloud",
+            "ja": "SoundCloud"
+          },
+          "icon": "/marks/soundcloud.svg"
+        },
+        "shazam": {
+          "url": "https://www.shazam.com/song/6841752639/christmas-looks-good-on-me",
+          "label": {
+            "en": "Shazam",
+            "ja": "Shazam"
+          },
+          "icon": "/marks/shazam.svg"
+        },
+        "deezer": {
+          "url": "https://www.deezer.com/us/album/1160272501",
+          "label": {
+            "en": "Deezer",
+            "ja": "Deezer"
+          },
+          "icon": "/marks/deezer.png"
+        },
+        "qobuz": {
+          "url": "https://open.qobuz.com/album/fulzdz5st1a9c",
+          "label": {
+            "en": "Qobuz",
+            "ja": "Qobuz"
+          },
+          "icon": "/marks/qobuz.ico"
+        },
+        "iheart": {
+          "url": "https://www.iheart.com/artist/kyomi-33283887/albums/christmas-looks-good-on-me-452152665/",
+          "label": {
+            "en": "iHeartRadio",
+            "ja": "iHeartRadio"
+          },
+          "icon": "/marks/iheartradio.svg"
+        },
+        "itunes": {
+          "url": "https://music.apple.com/us/album/christmas-looks-good-on-me-single/6841752638?uo=4&app=itunes",
+          "label": {
+            "en": "iTunes Store",
+            "ja": "iTunes Store"
+          },
+          "icon": "/marks/itunes.svg"
+        },
+        "hyperfollow": {
+          "url": "https://distrokid.com/hyperfollow/kyomi4/christmas-looks-good-on-me",
+          "label": {
+            "en": "HyperFollow",
+            "ja": "HyperFollow"
+          },
+          "icon": "/marks/hyperfollow.ico"
+        },
+        "tidal": {
+          "url": "https://tidal.com/album/christmas-looks-good-on-me/584111963",
+          "label": {
+            "en": "TIDAL",
+            "ja": "TIDAL"
+          },
+          "icon": "/marks/tidal.svg"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/music/Christmas-Looks-Good-on-Me-7714480465416783924",
+          "label": {
+            "en": "Use the TikTok sound",
+            "ja": "Use the TikTok sound"
+          },
+          "icon": "/marks/tiktok.svg"
+        }
+      }
+    },
+    {
+      "id": "onemore",
+      "published": true,
+      "title": "One More",
+      "cover": "/one-more-cover.webp",
+      "thumbnail": "/thumb-onemore.webp",
+      "alt": {
+        "en": "KYOMI One More — official single artwork",
+        "ja": "KYOMI One More — official single artwork"
+      },
+      "description": {
+        "en": [
+          "New single · January 1, 2027",
+          "Find the courage to rise and try one more time."
+        ],
+        "ja": [
+          "新曲・2027年1月1日リリース",
+          "もう一度、立ち上がる勇気を。"
+        ]
+      },
+      "homeServices": [
+        "spotify",
+        "applemusic",
+        "deezer"
+      ],
+      "services": {
+        "spotify": {
+          "url": "https://open.spotify.com/track/1X9EbBSbrIeMVvJM0lnE46",
+          "label": {
+            "en": "Spotify",
+            "ja": "Spotify"
+          },
+          "icon": "/marks/spotify.svg"
+        },
+        "applemusic": {
+          "url": "https://music.apple.com/us/album/one-more/6854954011?i=6854954012",
+          "label": {
+            "en": "Apple Music",
+            "ja": "Apple Music"
+          },
+          "icon": "/marks/applemusic.svg"
+        },
+        "deezer": {
+          "url": "https://www.deezer.com/track/4510523021",
+          "label": {
+            "en": "Deezer",
+            "ja": "Deezer"
+          },
+          "icon": "/marks/deezer.png"
+        },
+        "hyperfollow": {
+          "url": "https://distrokid.com/hyperfollow/kyomi4/one-more",
+          "label": {
+            "en": "Other services · HyperFollow",
+            "ja": "その他の配信先 · HyperFollow"
+          },
+          "icon": "/marks/hyperfollow.ico"
+        }
+      }
+    }
+  ]
+}
