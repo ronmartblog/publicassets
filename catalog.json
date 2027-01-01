@@ -451,6 +451,66 @@
           "icon": "/marks/hyperfollow.ico"
         }
       }
+    },
+    {
+      "id": "riseup",
+      "published": true,
+      "title": "One More (Rise Up Mix)",
+      "cover": "https://ronmartblog.github.io/publicassets/rise-up-cover.webp",
+      "thumbnail": "https://ronmartblog.github.io/publicassets/rise-up-thumb.webp",
+      "alt": {
+        "en": "KYOMI One More (Rise Up Mix) — official gold single artwork",
+        "ja": "KYOMI「One More (Rise Up Mix)」のゴールドの公式ジャケット"
+      },
+      "description": {
+        "en": [
+          "New single · January 1, 2027",
+          "A soaring alternate mix for the moments when you need to rise and give it one more try."
+        ],
+        "ja": [
+          "新曲・2027年1月1日リリース",
+          "もう一度立ち上がり、挑戦する勇気をくれる別バージョン。"
+        ]
+      },
+      "homeServices": [
+        "spotify",
+        "applemusic",
+        "deezer"
+      ],
+      "services": {
+        "spotify": {
+          "url": "https://open.spotify.com/track/1RTPfz3826xHSSs5Sn5cBZ",
+          "label": {
+            "en": "Spotify",
+            "ja": "Spotify"
+          },
+          "icon": "/marks/spotify.svg"
+        },
+        "applemusic": {
+          "url": "https://music.apple.com/us/album/one-more-rise-up-mix/6855049079?i=6855049080",
+          "label": {
+            "en": "Apple Music",
+            "ja": "Apple Music"
+          },
+          "icon": "/marks/applemusic.svg"
+        },
+        "deezer": {
+          "url": "https://www.deezer.com/track/4510816021",
+          "label": {
+            "en": "Deezer",
+            "ja": "Deezer"
+          },
+          "icon": "/marks/deezer.png"
+        },
+        "hyperfollow": {
+          "url": "https://distrokid.com/hyperfollow/kyomi4/one-more-rise-up-mix",
+          "label": {
+            "en": "Other services · HyperFollow",
+            "ja": "その他の配信先 · HyperFollow"
+          },
+          "icon": "/marks/hyperfollow.ico"
+        }
+      }
     }
   ]
 }
